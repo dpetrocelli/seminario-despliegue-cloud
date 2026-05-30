@@ -1,0 +1,8 @@
+.claude/
+.ruff_cache/
+__pycache__/
+*.pyc
+.env
+.env.*
+terraform.tfstate*
+.terraform/
